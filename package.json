@@ -1,0 +1,28 @@
+{
+  "name": "psa-queue",
+  "version": "1.0.0",
+  "description": "PSA Queue System",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "setup": "npm install",
+    "prestart": "node -e \"require('dotenv')\"",
+    "start": "node server.js",
+    "verify": "node scripts/verify-setup.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "ex": "^0.1.4",
+    "express": "^5.2.1",
+    "googleapis": "^171.4.0",
+    "mongodb": "^7.2.0",
+    "socket.io": "^4.8.3"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

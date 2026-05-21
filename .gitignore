@@ -1,0 +1,15 @@
+node_modules/
+.env
+.env.*
+!.env.example
+credentials.json
+*.log
+npm-debug.log*
+public.7z
+*.7z
+temp_log_inspect.js
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+psaqueuesystemv2-setup-v2-features/
